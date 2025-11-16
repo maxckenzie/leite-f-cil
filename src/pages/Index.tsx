@@ -34,6 +34,10 @@ const Index = () => {
     }
   };
 
+  const handleUpdateStock = (newStock: number) => {
+    setStock(newStock);
+  };
+
   return (
     <div className="min-h-screen bg-background">
       <header className="border-b bg-card shadow-sm">
@@ -54,7 +58,7 @@ const Index = () => {
         <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
           <div className="lg:col-span-1">
             <div className="space-y-6 sticky top-6">
-              <StockCard availableLiters={stock} />
+              <StockCard availableLiters={stock} onUpdateStock={handleUpdateStock} />
               <OrderForm onAddOrder={handleAddOrder} availableStock={stock} />
             </div>
           </div>
