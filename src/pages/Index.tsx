@@ -135,6 +135,22 @@ const Index = () => {
                 />
               </div>
 
+              {/* Forma de Pagamento */}
+              <div className="space-y-1.5">
+                <Label className="text-xs font-bold uppercase tracking-wider text-[#40583D]/80">
+                  Forma de Pagamento
+                </Label>
+                <div className="flex items-center justify-between p-3 bg-[#F6F3EA] border border-[#40583D]/10 rounded-xl">
+                  <div className="flex items-center gap-3">
+                    <div className="p-2 bg-white rounded-lg border border-[#40583D]/5">
+                      <Utensils className="w-4 h-4 text-[#40583D]" />
+                    </div>
+                    <span className="text-sm font-semibold text-[#40583D]">Vale-Refeição (VR / Sodexo / Ticket)</span>
+                  </div>
+                  <span className="text-[10px] font-bold bg-emerald-100 text-emerald-700 px-2 py-0.5 rounded-full uppercase">Ativo</span>
+                </div>
+              </div>
+
               <div className="pt-2">
                 <Button
                   type="submit"
