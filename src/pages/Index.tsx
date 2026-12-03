@@ -12,7 +12,7 @@ interface Order {
 }
 
 const Index = () => {
-  const [stock, setStock] = useState(100);
+  const [stock, setStock] = useState(0);
   const [orders, setOrders] = useState<Order[]>([]);
 
   const handleAddOrder = (name: string, address: string, liters: number) => {
@@ -47,8 +47,8 @@ const Index = () => {
               <Milk className="h-6 w-6 text-primary-foreground" />
             </div>
             <div>
-              <h1 className="text-2xl font-bold text-foreground">Gestão de Vendas</h1>
-              <p className="text-sm text-muted-foreground">Controle seu estoque de leite</p>
+              <h1 className="text-2xl font-bold text-foreground"></h1>
+              <p className="text-sm text-muted-foreground"></p>
             </div>
           </div>
         </div>
