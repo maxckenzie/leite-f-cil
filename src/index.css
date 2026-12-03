@@ -2,81 +2,37 @@
 @tailwind components;
 @tailwind utilities;
 
-/* Definition of the design system. All colors, gradients, fonts, etc should be defined here. 
-All colors MUST be HSL.
-*/
-
 @layer base {
   :root {
-    --background: 210 40% 98%;
-    --foreground: 215 25% 27%;
+    --background: 48 33% 96%;
+    --foreground: 110 18% 30%;
 
     --card: 0 0% 100%;
-    --card-foreground: 215 25% 27%;
+    --card-foreground: 110 18% 30%;
 
     --popover: 0 0% 100%;
-    --popover-foreground: 215 25% 27%;
+    --popover-foreground: 110 18% 30%;
 
-    --primary: 210 85% 55%;
+    --primary: 23 90% 58%;
     --primary-foreground: 0 0% 100%;
 
-    --secondary: 145 60% 50%;
+    --secondary: 110 18% 30%;
     --secondary-foreground: 0 0% 100%;
 
-    --muted: 210 40% 96%;
-    --muted-foreground: 215 16% 47%;
+    --muted: 48 20% 90%;
+    --muted-foreground: 110 10% 45%;
 
-    --accent: 210 75% 92%;
-    --accent-foreground: 215 25% 27%;
+    --accent: 43 90% 73%;
+    --accent-foreground: 110 18% 30%;
 
     --destructive: 0 84% 60%;
     --destructive-foreground: 0 0% 100%;
 
-    --border: 214 32% 91%;
-    --input: 214 32% 91%;
-    --ring: 210 85% 55%;
+    --border: 48 20% 86%;
+    --input: 48 20% 86%;
+    --ring: 23 90% 58%;
 
     --radius: 0.75rem;
-
-    --gradient-primary: linear-gradient(135deg, hsl(210 85% 55%), hsl(210 75% 65%));
-    --gradient-card: linear-gradient(180deg, hsl(0 0% 100%), hsl(210 40% 99%));
-    --shadow-soft: 0 2px 8px -2px hsl(210 40% 85% / 0.3);
-    --shadow-medium: 0 4px 16px -4px hsl(210 40% 70% / 0.4);
-  }
-
-  .dark {
-    --background: 215 28% 17%;
-    --foreground: 210 40% 98%;
-
-    --card: 215 28% 20%;
-    --card-foreground: 210 40% 98%;
-
-    --popover: 215 28% 20%;
-    --popover-foreground: 210 40% 98%;
-
-    --primary: 210 85% 55%;
-    --primary-foreground: 0 0% 100%;
-
-    --secondary: 145 60% 45%;
-    --secondary-foreground: 0 0% 100%;
-
-    --muted: 215 28% 25%;
-    --muted-foreground: 215 20% 65%;
-
-    --accent: 215 28% 25%;
-    --accent-foreground: 210 40% 98%;
-
-    --destructive: 0 63% 31%;
-    --destructive-foreground: 210 40% 98%;
-
-    --border: 215 28% 28%;
-    --input: 215 28% 28%;
-    --ring: 210 85% 55%;
-
-    --gradient-primary: linear-gradient(135deg, hsl(210 85% 45%), hsl(210 75% 55%));
-    --gradient-card: linear-gradient(180deg, hsl(215 28% 20%), hsl(215 28% 22%));
-    --shadow-soft: 0 2px 8px -2px hsl(0 0% 0% / 0.3);
-    --shadow-medium: 0 4px 16px -4px hsl(0 0% 0% / 0.5);
   }
 }
 
@@ -86,6 +42,6 @@ All colors MUST be HSL.
   }
 
   body {
-    @apply bg-background text-foreground;
+    @apply bg-[#F6F3EA] text-[#40583D] font-sans;
   }
 }
