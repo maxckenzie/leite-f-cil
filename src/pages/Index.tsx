@@ -126,8 +126,8 @@ const Index = () => {
                   type="text"
                   placeholder="Digite seu nome completo"
                   value={clientName}
-                  onChange={(e) => setClientName(e.target.value)}
-                  className="h-12 bg-[#F6F3EA]/50 border-[#40583D]/20 focus-visible:ring-[#F47B32] rounded-xl"
+                  onChange={(e) => setClientName(e.target.value.toUpperCase())}
+                  className="h-12 bg-[#F6F3EA]/50 border-[#40583D]/20 focus-visible:ring-[#F47B32] rounded-xl uppercase"
                 />
               </div>
 
