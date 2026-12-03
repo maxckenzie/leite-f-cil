@@ -55,18 +55,10 @@ const Index = () => {
       {/* Cabeçalho */}
       <div className="w-full bg-white border-b border-[#40583D]/10 py-3 px-4 shadow-sm">
         <div className="max-w-md mx-auto flex items-center justify-between">
-          <div className="flex items-center gap-2">
-            <div className="w-10 h-10 rounded-xl bg-[#40583D] flex items-center justify-center text-[#F8D979] font-black text-xl shadow-sm">
-              BK
-            </div>
-            <div>
-              <h1 className="font-extrabold text-lg leading-tight tracking-tight text-[#40583D]">
-                BK LANCHES
-              </h1>
-              <span className="text-[11px] text-[#40583D]/70 font-medium tracking-wide uppercase">
-                Sabor e Qualidade
-              </span>
-            </div>
+          <div className="flex items-center">
+            <h1 className="font-extrabold text-lg leading-tight tracking-tight text-[#40583D]">
+              BK LANCHES
+            </h1>
           </div>
           <div className="flex items-center gap-1.5 text-xs bg-[#F8D979]/30 text-[#40583D] px-2.5 py-1 rounded-full font-medium">
             <Utensils className="w-3.5 h-3.5 text-[#F47B32]" />
