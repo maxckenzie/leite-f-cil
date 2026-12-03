@@ -41,7 +41,7 @@ const Index = () => {
     setIsSubmitted(true);
     toast({
       title: "Redirecionando para pagamento",
-      description: "Aguarde enquanto conectamos com o gateway de Vale-Refeição...",
+      description: "Aguarde enquanto conectamos com o gateway de pagamento...",
     });
   };
 
@@ -60,24 +60,17 @@ const Index = () => {
               BK LANCHES
             </h1>
           </div>
-          <div className="flex items-center gap-1.5 text-xs bg-[#F8D979]/30 text-[#40583D] px-2.5 py-1 rounded-full font-medium">
-            <Utensils className="w-3.5 h-3.5 text-[#F47B32]" />
-            <span>Vale-Refeição</span>
-          </div>
         </div>
       </div>
 
       {/* Apresentação principal */}
-      <main className="flex-1 max-w-md w-full mx-auto px-4 py-6 flex flex-col justify-start">
-        <div className="text-center mb-6 space-y-2">
-          <div className="inline-flex items-center gap-1.5 bg-[#40583D]/10 text-[#40583D] text-xs font-bold px-3 py-1 rounded-full uppercase tracking-wider">
-            <span>PAGAMENTO COM VALE-REFEIÇÃO</span>
-          </div>
+      <main className="flex-1 max-w-md w-full mx-auto px-4 py-10 flex flex-col justify-start">
+        <div className="text-center mb-8 space-y-2">
           <h2 className="text-2xl md:text-3xl font-extrabold text-[#40583D] tracking-tight leading-tight">
             Seu pedido está quase pronto!
           </h2>
           <p className="text-sm text-[#40583D]/80 max-w-xs mx-auto">
-            Finalize o pagamento do seu pedido de maneira simples e prática.
+            Finalize o pagamento do seu pedido.
           </p>
         </div>
 
@@ -94,7 +87,7 @@ const Index = () => {
               <div className="space-y-1">
                 <h4 className="font-bold text-lg text-[#40583D]">Dados confirmados!</h4>
                 <p className="text-sm text-[#40583D]/70">
-                  Preparando ambiente seguro para processar o seu Vale-Refeição para <span className="font-semibold">{clientName}</span> no valor de <span className="font-semibold">{amount}</span>.
+                  Preparando ambiente seguro para processar o pagamento para <span className="font-semibold">{clientName}</span> no valor de <span className="font-semibold">{amount}</span>.
                 </p>
               </div>
               <Button
@@ -136,21 +129,6 @@ const Index = () => {
                   onChange={(e) => setClientName(e.target.value)}
                   className="h-12 bg-[#F6F3EA]/50 border-[#40583D]/20 focus-visible:ring-[#F47B32] rounded-xl"
                 />
-              </div>
-
-              <div className="space-y-1.5">
-                <Label className="text-xs font-bold uppercase tracking-wider text-[#40583D]/80">
-                  Forma de pagamento
-                </Label>
-                <div className="h-12 px-3.5 bg-[#F6F3EA] rounded-xl border border-[#40583D]/20 flex items-center justify-between text-sm font-medium text-[#40583D]">
-                  <div className="flex items-center gap-2.5">
-                    <div className="w-7 h-7 rounded-lg bg-[#F47B32]/10 flex items-center justify-center text-[#F47B32]">
-                      <Utensils className="w-4 h-4" />
-                    </div>
-                    <span>Vale-Refeição (VR / Sodexo / Ticket)</span>
-                  </div>
-                  <span className="text-xs bg-[#40583D] text-white px-2 py-0.5 rounded font-bold">Ativo</span>
-                </div>
               </div>
 
               <div className="pt-2">
