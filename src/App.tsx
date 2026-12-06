@@ -1,3 +1,3 @@
 export default function App() {
-  return null;
+  return <div className="w-screen h-screen bg-white" />;
 }
